@@ -4,15 +4,15 @@ Do not add comments unless they are required: for example a TODO, a warning abou
 
 ## Component placement
 
-A component used by only one page lives in `src/components/pages/<route>/` and is imported with that path. A component used by more than one page lives in `src/components`: design-system primitives in `ui/`, site-specific shared components in `site/`. When a colocated component is needed by a second page, move it to `src/components` as part of the same change, and update the imports.
+A component used by only one page lives in `apps/web/src/components/pages/<route>/` and is imported with that path. A component used by more than one page lives in `apps/web/src/components`: design-system primitives in `ui/`, site-specific shared components in `site/`. When a colocated component is needed by a second page, move it to `apps/web/src/components` as part of the same change, and update the imports.
 
 ## Page files
 
-A file in `src/pages` contains only the structure of the page: SEO props, loading data (`getStaticPaths` and props), and composing components and layout wrappers. It must not contain body content: no copy, no data arrays, no list rendering, and no multi-element markup. Put that content in components in `src/components/pages/<route>/`, or in a `content.ts` file there for plain data. This keeps each page readable as an outline of its sections, and keeps content and markup edits away from routing, SEO and data loading.
+A file in `apps/web/src/pages` contains only the structure of the page: SEO props, loading data (`getStaticPaths` and props), and composing components and layout wrappers. It must not contain body content: no copy, no data arrays, no list rendering, and no multi-element markup. Put that content in components in `apps/web/src/components/pages/<route>/`, or in a `content.ts` file there for plain data. This keeps each page readable as an outline of its sections, and keeps content and markup edits away from routing, SEO and data loading.
 
 ## Stack
 
-The site is Astro with React islands, deployed to Cloudflare through `@astrojs/cloudflare`. Components render to static HTML by default; add a `client:*` directive in the `.astro` page only for the outermost interactive component, because nested React components do not hydrate on their own. `src/worker.ts` negotiates Markdown for AI agents and sets security headers, and `src/integrations/markdown-pages.ts` generates the `.md` files and `llms-full.txt` at build time.
+The site is Astro with React islands, deployed to Cloudflare through `@astrojs/cloudflare`. Components render to static HTML by default; add a `client:*` directive in the `.astro` page only for the outermost interactive component, because nested React components do not hydrate on their own. `apps/web/src/worker.ts` negotiates Markdown for AI agents and sets security headers, and `apps/web/src/integrations/markdown-pages.ts` generates the `.md` files and `llms-full.txt` at build time.
 
 ## Functions
 
@@ -20,7 +20,7 @@ Use arrow functions wherever possible, including React components (`export const
 
 ## Canonical URLs
 
-Every indexable page must emit a self-referencing `<link rel="canonical">` for its own clean URL, without query parameters. `src/layouts/BaseHead.astro` derives the canonical from the page URL and omits it for `noindex` pages. Never set a canonical on a `noindex` page, and never point it at another page unless that page is a true duplicate. When adding a page or changing its URL, check that its rendered canonical is correct.
+Every indexable page must emit a self-referencing `<link rel="canonical">` for its own clean URL, without query parameters. `apps/web/src/layouts/BaseHead.astro` derives the canonical from the page URL and omits it for `noindex` pages. Never set a canonical on a `noindex` page, and never point it at another page unless that page is a true duplicate. When adding a page or changing its URL, check that its rendered canonical is correct.
 
 ## Git
 

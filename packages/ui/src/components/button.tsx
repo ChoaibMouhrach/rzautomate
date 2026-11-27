@@ -1,0 +1,43 @@
+"use client";
+
+import {
+  Button as AriaButton,
+  composeRenderProps,
+  type ButtonProps as AriaButtonProps,
+} from "react-aria-components";
+import { focusRing, tv, type VariantProps } from "../lib";
+
+export const button = tv({
+  extend: focusRing,
+  base: "inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium transition-[background-color,filter] disabled:cursor-default disabled:opacity-50",
+  variants: {
+    variant: {
+      primary:
+        "bg-primary text-primary-foreground hover:brightness-90 pressed:brightness-80",
+      secondary: "bg-field hover:bg-field/70 pressed:bg-field/60",
+      ghost: "hover:bg-field pressed:bg-field",
+      danger:
+        "bg-danger text-danger-foreground hover:brightness-90 pressed:brightness-80",
+    },
+    size: {
+      sm: "h-8 px-3 text-sm",
+      md: "h-10 px-4 text-sm",
+      lg: "h-12 px-6 text-base",
+      icon: "size-10",
+    },
+  },
+  defaultVariants: { variant: "primary", size: "md" },
+});
+
+export type ButtonVariantProps = VariantProps<typeof button>;
+
+export interface ButtonProps extends AriaButtonProps, ButtonVariantProps {}
+
+export const Button = ({ variant, size, className, ...props }: ButtonProps) => (
+  <AriaButton
+    {...props}
+    className={composeRenderProps(className, (className, renderProps) =>
+      button({ ...renderProps, variant, size, className }),
+    )}
+  />
+);

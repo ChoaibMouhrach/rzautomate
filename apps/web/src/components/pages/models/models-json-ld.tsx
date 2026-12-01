@@ -31,6 +31,7 @@ export const ModelsJsonLd = () => (
         url: absoluteUrl("/models"),
         dateModified: modelsCheckedAt,
         creator: { "@id": absoluteUrl("/#organization") },
+        license: absoluteUrl("/terms"),
       },
       faqPageJsonLd(faqs, {
         name: "AI model pricing FAQ",

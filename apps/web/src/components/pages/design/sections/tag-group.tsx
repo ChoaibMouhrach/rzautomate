@@ -1,4 +1,4 @@
-import { Tag, TagGroup } from "@rzautomate/ui/tag-group";
+import { Tag, TagGroup } from "@rizonllc/rzds/tag-group";
 import { useListData } from "react-aria-components";
 import type { SectionMeta } from "../section";
 

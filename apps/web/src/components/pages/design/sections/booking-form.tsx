@@ -1,11 +1,11 @@
-import { Button } from "@rzautomate/ui/button";
-import { Checkbox } from "@rzautomate/ui/checkbox";
-import { Form } from "@rzautomate/ui/form";
-import { NumberField } from "@rzautomate/ui/number-field";
-import { Radio, RadioGroup } from "@rzautomate/ui/radio-group";
-import { Slider } from "@rzautomate/ui/slider";
-import { Switch } from "@rzautomate/ui/switch";
-import { TextField } from "@rzautomate/ui/text-field";
+import { Button } from "@rizonllc/rzds/button";
+import { Checkbox } from "@rizonllc/rzds/checkbox";
+import { Form } from "@rizonllc/rzds/form";
+import { NumberField } from "@rizonllc/rzds/number-field";
+import { Radio, RadioGroup } from "@rizonllc/rzds/radio-group";
+import { Slider } from "@rizonllc/rzds/slider";
+import { Switch } from "@rizonllc/rzds/switch";
+import { TextField } from "@rizonllc/rzds/text-field";
 import { useState } from "react";
 import type { SectionMeta } from "../section";
 

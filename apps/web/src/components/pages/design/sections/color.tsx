@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { parseColor, type Color } from "react-aria-components";
-import { ColorArea } from "@rzautomate/ui/color-area";
-import { ColorField } from "@rzautomate/ui/color-field";
-import { ColorPicker } from "@rzautomate/ui/color-picker";
-import { ColorSlider } from "@rzautomate/ui/color-slider";
-import { ColorSwatch } from "@rzautomate/ui/color-swatch";
+import { ColorArea } from "@rizonllc/rzds/color-area";
+import { ColorField } from "@rizonllc/rzds/color-field";
+import { ColorPicker } from "@rizonllc/rzds/color-picker";
+import { ColorSlider } from "@rizonllc/rzds/color-slider";
+import { ColorSwatch } from "@rizonllc/rzds/color-swatch";
 import {
   ColorSwatchPicker,
   ColorSwatchPickerItem,
-} from "@rzautomate/ui/color-swatch-picker";
-import { ColorWheel } from "@rzautomate/ui/color-wheel";
+} from "@rizonllc/rzds/color-swatch-picker";
+import { ColorWheel } from "@rizonllc/rzds/color-wheel";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

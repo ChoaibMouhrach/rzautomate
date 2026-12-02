@@ -1,4 +1,4 @@
-import { Breadcrumb, BreadcrumbLink, Breadcrumbs } from "@rzautomate/ui/breadcrumbs";
+import { Breadcrumb, BreadcrumbLink, Breadcrumbs } from "@rizonllc/rzds/breadcrumbs";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

@@ -1,5 +1,5 @@
-import { NumberField } from "@rzautomate/ui/number-field";
-import { Slider } from "@rzautomate/ui/slider";
+import { NumberField } from "@rizonllc/rzds/number-field";
+import { Slider } from "@rizonllc/rzds/slider";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

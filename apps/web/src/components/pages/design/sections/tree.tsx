@@ -1,5 +1,5 @@
 import { FileText, Folder } from "lucide-react";
-import { Tree, TreeItem } from "@rzautomate/ui/tree";
+import { Tree, TreeItem } from "@rizonllc/rzds/tree";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

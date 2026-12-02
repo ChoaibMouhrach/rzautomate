@@ -1,4 +1,4 @@
-import { TokenField, TokenFieldValue } from "@rzautomate/ui/token-field";
+import { TokenField, TokenFieldValue } from "@rizonllc/rzds/token-field";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

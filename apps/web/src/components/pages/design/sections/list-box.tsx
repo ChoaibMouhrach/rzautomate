@@ -1,4 +1,4 @@
-import { ListBox, ListBoxItem, ListBoxSection } from "@rzautomate/ui/list-box";
+import { ListBox, ListBoxItem, ListBoxSection } from "@rizonllc/rzds/list-box";
 import { Bot, FileText, Mail, Table2 } from "lucide-react";
 import { useState } from "react";
 import type { Selection } from "react-aria-components";

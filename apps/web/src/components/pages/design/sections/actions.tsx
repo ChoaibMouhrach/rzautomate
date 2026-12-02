@@ -1,12 +1,12 @@
 import { useState } from "react";
 import type { Selection } from "react-aria-components";
 import { ArrowRight, Bold, Italic, List, Underline } from "lucide-react";
-import { Button } from "@rzautomate/ui/button";
-import { Group } from "@rzautomate/ui/group";
-import { Link, LinkButton } from "@rzautomate/ui/link";
-import { Separator } from "@rzautomate/ui/separator";
-import { ToggleButton, ToggleButtonGroup } from "@rzautomate/ui/toggle-button";
-import { Toolbar } from "@rzautomate/ui/toolbar";
+import { Button } from "@rizonllc/rzds/button";
+import { Group } from "@rizonllc/rzds/group";
+import { Link, LinkButton } from "@rizonllc/rzds/link";
+import { Separator } from "@rizonllc/rzds/separator";
+import { ToggleButton, ToggleButtonGroup } from "@rizonllc/rzds/toggle-button";
+import { Toolbar } from "@rizonllc/rzds/toolbar";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

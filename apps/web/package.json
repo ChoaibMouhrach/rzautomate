@@ -25,7 +25,7 @@
     "@fontsource/geist": "^5.3.0",
     "@fontsource/instrument-serif": "^5.3.0",
     "@resvg/resvg-js": "^2.6.2",
-    "@rzautomate/ui": "workspace:*",
+    "@rizonllc/rzds": "git+ssh://git@github.com/rizonllc/rzds.git#v0.2.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.4",
     "astro": "^7.4.7",

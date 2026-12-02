@@ -1,4 +1,4 @@
-import { VirtualListBox, VirtualListBoxItem } from "@rzautomate/ui/virtualizer";
+import { VirtualListBox, VirtualListBoxItem } from "@rizonllc/rzds/virtualizer";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

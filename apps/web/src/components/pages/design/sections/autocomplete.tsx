@@ -1,6 +1,6 @@
-import { Autocomplete } from "@rzautomate/ui/autocomplete";
-import { ListBox, ListBoxItem } from "@rzautomate/ui/list-box";
-import { Menu, MenuItem, MenuSection } from "@rzautomate/ui/menu";
+import { Autocomplete } from "@rizonllc/rzds/autocomplete";
+import { ListBox, ListBoxItem } from "@rizonllc/rzds/list-box";
+import { Menu, MenuItem, MenuSection } from "@rizonllc/rzds/menu";
 import { FileText, Inbox, Mail, Receipt, Users, Workflow } from "lucide-react";
 import { useState } from "react";
 import type { SectionMeta } from "../section";

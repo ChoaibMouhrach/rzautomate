@@ -1,6 +1,6 @@
-import { Checkbox, CheckboxGroup } from "@rzautomate/ui/checkbox";
-import { Radio, RadioGroup } from "@rzautomate/ui/radio-group";
-import { Switch } from "@rzautomate/ui/switch";
+import { Checkbox, CheckboxGroup } from "@rizonllc/rzds/checkbox";
+import { Radio, RadioGroup } from "@rizonllc/rzds/radio-group";
+import { Switch } from "@rizonllc/rzds/switch";
 import { useState } from "react";
 import type { SectionMeta } from "../section";
 

@@ -1,4 +1,4 @@
-import { NavigationTree, NavigationTreeItem } from "@rzautomate/ui/navigation-tree";
+import { NavigationTree, NavigationTreeItem } from "@rizonllc/rzds/navigation-tree";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

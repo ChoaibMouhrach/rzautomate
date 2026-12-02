@@ -1,5 +1,5 @@
-import { Button } from "@rzautomate/ui/button";
-import { Tooltip } from "@rzautomate/ui/tooltip";
+import { Button } from "@rizonllc/rzds/button";
+import { Tooltip } from "@rizonllc/rzds/tooltip";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

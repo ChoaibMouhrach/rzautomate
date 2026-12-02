@@ -1,6 +1,6 @@
-import { Button } from "@rzautomate/ui/button";
+import { Button } from "@rizonllc/rzds/button";
 import { DialogTrigger, Dialog } from "react-aria-components";
-import { Popover } from "@rzautomate/ui/popover";
+import { Popover } from "@rizonllc/rzds/popover";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

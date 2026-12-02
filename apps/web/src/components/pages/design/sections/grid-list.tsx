@@ -1,4 +1,4 @@
-import { GridList, GridListItem } from "@rzautomate/ui/grid-list";
+import { GridList, GridListItem } from "@rizonllc/rzds/grid-list";
 import { Building2, FileText } from "lucide-react";
 import { useListData } from "react-aria-components";
 import type { SectionMeta } from "../section";

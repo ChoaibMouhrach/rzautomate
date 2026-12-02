@@ -1,7 +1,7 @@
-import { Menu, MenuItem, MenuSection, MenuSeparator, MenuTrigger, SubmenuTrigger } from "@rzautomate/ui/menu";
+import { Menu, MenuItem, MenuSection, MenuSeparator, MenuTrigger, SubmenuTrigger } from "@rizonllc/rzds/menu";
 import { Copy, Download, MoreHorizontal, Pause, Pencil, Play, Send, Trash2 } from "lucide-react";
 import { useState } from "react";
-import { Button } from "@rzautomate/ui/button";
+import { Button } from "@rizonllc/rzds/button";
 import type { Selection } from "react-aria-components";
 import type { SectionMeta } from "../section";
 

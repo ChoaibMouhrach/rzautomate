@@ -1,5 +1,5 @@
 import { useAsyncList } from "react-aria-components";
-import { ComboBox, ComboBoxItem } from "@rzautomate/ui/combo-box";
+import { ComboBox, ComboBoxItem } from "@rizonllc/rzds/combo-box";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

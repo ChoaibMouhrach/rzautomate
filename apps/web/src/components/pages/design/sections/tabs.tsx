@@ -1,4 +1,4 @@
-import { Tab, TabList, TabPanel, Tabs } from "@rzautomate/ui/tabs";
+import { Tab, TabList, TabPanel, Tabs } from "@rizonllc/rzds/tabs";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

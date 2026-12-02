@@ -1,7 +1,7 @@
-import { DropZone } from "@rzautomate/ui/drop-zone";
+import { DropZone } from "@rizonllc/rzds/drop-zone";
 import { FileUp } from "lucide-react";
 import { useState } from "react";
-import { Button } from "@rzautomate/ui/button";
+import { Button } from "@rizonllc/rzds/button";
 import { FileTrigger, Text } from "react-aria-components";
 import type { SectionMeta } from "../section";
 

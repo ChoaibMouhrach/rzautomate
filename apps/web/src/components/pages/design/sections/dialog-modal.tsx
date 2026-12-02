@@ -1,4 +1,4 @@
-import { Button } from "@rzautomate/ui/button";
+import { Button } from "@rizonllc/rzds/button";
 import {
   Dialog,
   DialogDescription,
@@ -6,8 +6,8 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@rzautomate/ui/dialog";
-import { Modal } from "@rzautomate/ui/modal";
+} from "@rizonllc/rzds/dialog";
+import { Modal } from "@rizonllc/rzds/modal";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

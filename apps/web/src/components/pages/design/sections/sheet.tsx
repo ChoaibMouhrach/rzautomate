@@ -1,6 +1,6 @@
-import { Button } from "@rzautomate/ui/button";
-import { DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@rzautomate/ui/dialog";
-import { Sheet, SheetTrigger } from "@rzautomate/ui/sheet";
+import { Button } from "@rizonllc/rzds/button";
+import { DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@rizonllc/rzds/dialog";
+import { Sheet, SheetTrigger } from "@rizonllc/rzds/sheet";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

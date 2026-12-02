@@ -1,5 +1,5 @@
-import { Button } from "@rzautomate/ui/button";
-import { ToastRegion, toastQueue } from "@rzautomate/ui/toast";
+import { Button } from "@rizonllc/rzds/button";
+import { ToastRegion, toastQueue } from "@rizonllc/rzds/toast";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

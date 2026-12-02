@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Selection, SortDescriptor } from "react-aria-components";
-import { Cell, Column, Row, Table, TableBody, TableHeader } from "@rzautomate/ui/table";
+import { Cell, Column, Row, Table, TableBody, TableHeader } from "@rizonllc/rzds/table";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

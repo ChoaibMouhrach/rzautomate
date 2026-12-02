@@ -36,7 +36,7 @@ export const DesignGallery = () => (
       <header className="flex flex-col gap-2">
         <h1 className="text-4xl font-semibold tracking-tight">Design system</h1>
         <p className="text-muted-foreground">
-          {sections.length} components from @rzautomate/ui, shown with
+          {sections.length} components from @rizonllc/rzds, shown with
           real-world data.
         </p>
       </header>

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Key } from "react-aria-components";
-import { Select, SelectItem, SelectSection } from "@rzautomate/ui/select";
+import { Select, SelectItem, SelectSection } from "@rizonllc/rzds/select";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

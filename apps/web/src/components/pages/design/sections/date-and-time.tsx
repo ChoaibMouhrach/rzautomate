@@ -1,9 +1,9 @@
 import { useState } from "react";
 import type { DateRange, DateValue, TimeValue } from "react-aria-components";
-import { Calendar, RangeCalendar } from "@rzautomate/ui/calendar";
-import { DateField, TimeField } from "@rzautomate/ui/date-field";
-import { DatePicker } from "@rzautomate/ui/date-picker";
-import { DateRangePicker } from "@rzautomate/ui/date-range-picker";
+import { Calendar, RangeCalendar } from "@rizonllc/rzds/calendar";
+import { DateField, TimeField } from "@rizonllc/rzds/date-field";
+import { DatePicker } from "@rizonllc/rzds/date-picker";
+import { DateRangePicker } from "@rizonllc/rzds/date-range-picker";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

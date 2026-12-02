@@ -1,4 +1,4 @@
-import { ProgressBar } from "@rzautomate/ui/progress-bar";
+import { ProgressBar } from "@rizonllc/rzds/progress-bar";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

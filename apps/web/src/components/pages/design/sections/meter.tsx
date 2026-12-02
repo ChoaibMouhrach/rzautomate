@@ -1,4 +1,4 @@
-import { Meter } from "@rzautomate/ui/meter";
+import { Meter } from "@rizonllc/rzds/meter";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

@@ -1,5 +1,5 @@
-import { SearchField } from "@rzautomate/ui/search-field";
-import { TextField } from "@rzautomate/ui/text-field";
+import { SearchField } from "@rizonllc/rzds/search-field";
+import { TextField } from "@rizonllc/rzds/text-field";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

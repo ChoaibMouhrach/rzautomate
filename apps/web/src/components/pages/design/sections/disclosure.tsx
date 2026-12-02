@@ -1,4 +1,4 @@
-import { Disclosure, DisclosureGroup } from "@rzautomate/ui/disclosure";
+import { Disclosure, DisclosureGroup } from "@rizonllc/rzds/disclosure";
 import type { SectionMeta } from "../section";
 
 export const meta: SectionMeta = {

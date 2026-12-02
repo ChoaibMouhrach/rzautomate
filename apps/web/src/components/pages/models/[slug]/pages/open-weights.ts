@@ -173,7 +173,7 @@ export const openWeightsPages: ModelPageContent[] = [
       { label: "Context", value: "1M tokens" },
       { label: "Max output", value: "1M tokens" },
     ],
-    notice: { text: "A newer version is available.", link: { label: "See Kimi K3.1 Pro →", href: "#versions" } },
+    notice: { text: "A newer version is available.", link: { label: "See Kimi K3.1 Pro →", href: "/models/kimi-k3-1-pro" } },
     pricing: {
       columns: ["Price type", "Per 1M tokens"],
       rows: [["Input", "$3.00"], ["Cached input", "$0.30"], ["Output", "$15.00"], ["Web search", "$0.004 per search"]],
@@ -183,7 +183,7 @@ export const openWeightsPages: ModelPageContent[] = [
     calc: {
       intro: "Pick a job or enter your own numbers. Reasoning tokens count as output, so leave room for them.",
       note: "Uses standard rates. Ignores tax, batch discounts and long-context surcharges.",
-      compare: [{ name: "Kimi K3.1 Pro", monthly: "$8.00" }, "qwen-3-8-max", "deepseek-v4-pro"],
+      compare: ["kimi-k3-1-pro", "qwen-3-8-max", "deepseek-v4-pro"],
       service: "agent-development",
     },
     specs: [["Context window", "1M tokens"], ["Max output", "131K default, up to 1M"], ["Input types", "Text, image, video"], ["Output types", "Text"], ["Tool calling", "Yes"], ["Structured output", "Not confirmed"], ["Reasoning", "Always on, max effort"], ["Knowledge cutoff", "Not published"], ["Release date", "July 16, 2026"], ["Size", "2.8T parameters, 104B active"], ["Open weights", "Yes, since July 27, 2026"], ["License", "Kimi K3 License"], ["API model ID", "kimi-k3"]],
@@ -199,7 +199,7 @@ export const openWeightsPages: ModelPageContent[] = [
     compare: {
       rows: [
         { name: "Kimi K3", slug: "kimi-k3", input: "$3.00", output: "$15.00", context: "1M", why: "Open weights, strong agent scores", current: true },
-        { name: "Kimi K3.1 Pro", input: "$2.00", output: "$10.00", context: "1M", why: "Newer and cheaper upgrade" },
+        { name: "Kimi K3.1 Pro", slug: "kimi-k3-1-pro", input: "$2.00", output: "$10.00", context: "1M", why: "Newer and cheaper upgrade" },
         { name: "Qwen3.8-Max", slug: "qwen-3-8-max", input: "$2.00", output: "$6.00", context: "1M", why: "Lower output price" },
         { name: "DeepSeek V4 Pro", slug: "deepseek-v4-pro", input: "$1.32", output: "$3.96", context: "1M", why: "MIT license, off-peak discount" },
         { name: "Claude Opus 5.5", slug: "claude-opus-5-5", input: "$4.00", output: "$20.00", context: "1M", why: "Closed frontier rival" },
@@ -215,7 +215,7 @@ export const openWeightsPages: ModelPageContent[] = [
     versions: {
       heading: "Kimi versions",
       rows: [
-        { name: "Kimi K3.1 Pro", released: "2026-10-23", input: "$2.00", output: "$10.00", status: "Latest" },
+        { name: "Kimi K3.1 Pro", slug: "kimi-k3-1-pro", released: "2026-10-23", input: "$2.00", output: "$10.00", status: "Latest" },
         { name: "Kimi K3", slug: "kimi-k3", released: "2026-07-16", input: "$3.00", output: "$15.00", status: "Previous" },
         { name: "Kimi K2.7 Code", released: "—", input: "$0.95", output: "$4.00", status: "Previous" },
         { name: "Kimi K2.6", released: "—", input: "$0.95", output: "$4.00", status: "Previous" },
@@ -232,9 +232,84 @@ export const openWeightsPages: ModelPageContent[] = [
     ],
     cta: { heading: "Want Kimi K3 working inside your tools?", body: "We build AI agents and automations that let a business grow without adding headcount. On the call we tell you which model fits your work and what it costs at your volume.", service: "agent-development", link: services.agent },
     related: [
+      { slug: "kimi-k3-1-pro", line: "The newer, cheaper Kimi" },
       { slug: "qwen-3-8-max", line: "Alibaba's flagship at a lower output price" },
       { slug: "deepseek-v4-pro", line: "MIT-licensed flagship with off-peak rates" },
-      { slug: "claude-opus-5-5", line: "Anthropic's top closed model" },
+    ],
+  },
+  {
+    slug: "kimi-k3-1-pro",
+    title: "Kimi K3.1 Pro API Pricing & Context",
+    description: "Kimi K3.1 Pro costs $2 per 1M input and $10 per 1M output tokens on Moonshot's API. 1M context, open weights, and how it compares to Kimi K3.",
+    h1: "Kimi K3.1 Pro API pricing and specs",
+    summary: "Kimi K3.1 Pro costs $2 per million input tokens and $10 per million output tokens on Moonshot's API. Cached input drops to $0.20. Kimi K3.1 Pro holds 1 million tokens, reads text, images and video, and its weights are open under the Kimi K3.1 Pro License. It costs a third less than Kimi K3.",
+    tiles: [
+      { label: "Input", value: "$2 / 1M" },
+      { label: "Output", value: "$10 / 1M" },
+      { label: "Context", value: "1M tokens" },
+      { label: "Max output", value: "1M tokens" },
+    ],
+    pricing: {
+      columns: ["Price type", "Per 1M tokens"],
+      rows: [["Input", "$2.00"], ["Cached input", "$0.20"], ["Cache write, 5 minute", "$2.00"], ["Cache write, 1 hour", "$4.00"], ["Output", "$10.00"], ["Highspeed input", "$4.00"], ["Highspeed output", "$20.00"]],
+      plain: "Output costs 5× input, and reasoning tokens bill as output. The Highspeed tier doubles both prices for 2 to 3 times the speed.",
+      source: "Prices checked December 2, 2026 on Moonshot's pricing page.",
+    },
+    calc: {
+      intro: "Pick a job or enter your own numbers. Reasoning tokens count as output, so leave room for them.",
+      note: "Uses standard rates. Ignores tax, batch discounts and the Highspeed tier.",
+      compare: ["kimi-k3", "qwen-3-8-max", "deepseek-v4-pro"],
+      service: "agent-development",
+    },
+    specs: [["Context window", "1M tokens"], ["Max output", "131K default, up to 1M"], ["Input types", "Text, image, video"], ["Output types", "Text"], ["Tool calling", "Yes"], ["Structured output", "Yes"], ["Reasoning", "Always on, effort low, high or max"], ["Knowledge cutoff", "Not published"], ["Release date", "October 23, 2026"], ["Size", "2.8T parameters, 104B active"], ["Open weights", "Yes"], ["License", "Kimi K3.1 Pro License"], ["API model ID", "kimi-k3.1-pro"]],
+    access: {
+      columns: accessColumns,
+      rows: [["Moonshot API", "kimi-k3.1-pro", "$2.00", "$10.00"], ["Moonshot API, Highspeed", "kimi-k3.1-pro-highspeed", "$4.00", "$20.00"]],
+      line: "Moonshot's Batch API bills Kimi K3.1 Pro at 60% of these prices for jobs that do not need a live answer.",
+    },
+    free: {
+      answer: "Kimi K3.1 Pro is paid per token on the API, and Moonshot unlocks it after a first top-up of $1. The weights are free to download on Hugging Face, but companies that resell model access above $20 million a year need a separate agreement.",
+      rows: ["No free API tier", "Unlocked after a $1 top-up", "Open weights with license conditions"],
+    },
+    compare: {
+      rows: [
+        { name: "Kimi K3.1 Pro", slug: "kimi-k3-1-pro", input: "$2.00", output: "$10.00", context: "1M", why: "Newest Kimi, open weights", current: true },
+        { name: "Kimi K3", slug: "kimi-k3", input: "$3.00", output: "$15.00", context: "1M", why: "Older and pricier" },
+        { name: "Qwen3.8-Max", slug: "qwen-3-8-max", input: "$2.00", output: "$6.00", context: "1M", why: "Lower output price" },
+        { name: "DeepSeek V4 Pro", slug: "deepseek-v4-pro", input: "$1.32", output: "$3.96", context: "1M", why: "MIT license, off-peak discount" },
+        { name: "Claude Opus 5.5", slug: "claude-opus-5-5", input: "$4.00", output: "$20.00", context: "1M", why: "Closed frontier rival" },
+      ],
+      line: "Kimi K3.1 Pro is cheaper than Kimi K3 and scores higher on Moonshot's coding benchmarks. Qwen3.8-Max and DeepSeek V4 Pro still cost less per output token.",
+    },
+    fit: {
+      good: ["Long coding and agent runs", "Financial research and modeling", "Teams that want to self-host"],
+      bad: ["Cheap high-volume replies", "Fast, short answers", "Tasks that need low temperature"],
+      take: "We start with Kimi K3.1 Pro for new agent builds that run many steps. It costs less than Kimi K3 and Moonshot reports fewer factual errors.",
+      links: [services.agent],
+    },
+    versions: {
+      heading: "Kimi versions",
+      rows: [
+        { name: "Kimi K3.1 Pro", slug: "kimi-k3-1-pro", released: "2026-10-23", input: "$2.00", output: "$10.00", status: "Latest" },
+        { name: "Kimi K3", slug: "kimi-k3", released: "2026-07-16", input: "$3.00", output: "$15.00", status: "Previous" },
+        { name: "Kimi K2.7 Code", released: "—", input: "$0.95", output: "$4.00", status: "Previous" },
+        { name: "Kimi K2.6", released: "—", input: "$0.95", output: "$4.00", status: "Previous" },
+      ],
+      line: "The K2 series closed to new users on October 31, 2026 and retires by the end of December 2026.",
+    },
+    faqs: [
+      { question: "How much does Kimi K3.1 Pro cost?", answer: "Kimi K3.1 Pro costs $2 per million input tokens and $10 per million output tokens on Moonshot's API. Cached input costs $0.20. Reasoning tokens bill as output. Answering 1,000 support emails a month with Kimi K3.1 Pro costs about $8, before any reasoning tokens on top of the reply." },
+      { question: "Is Kimi K3.1 Pro free?", answer: "The Kimi K3.1 Pro API is paid per token, and Moonshot unlocks it after a top-up of at least $1. The weights are free to download from Hugging Face under the Kimi K3.1 Pro License, which adds conditions for companies that resell model access at scale." },
+      { question: "What is the Kimi K3.1 Pro context window?", answer: "Kimi K3.1 Pro has a context window of 1,048,576 tokens, about 1 million. Replies default to 131K tokens and can go up to the full window. Moonshot lists one price for the whole window, so long prompts on Kimi K3.1 Pro carry no surcharge." },
+      { question: "When was Kimi K3.1 Pro released?", answer: "Kimi K3.1 Pro launched on Moonshot's API on October 23, 2026, as the first model in the K3.1 series. It is a post-trained version of Kimi K3 with more reinforcement learning. Moonshot also sells a faster Highspeed tier of the same model." },
+      { question: "What is the Kimi K3.1 Pro API model ID?", answer: "The Kimi K3.1 Pro API model ID is kimi-k3.1-pro. The faster tier uses kimi-k3.1-pro-highspeed and costs twice as much. Reasoning effort can be low, high or max, and max is the default. Kimi K3.1 Pro works through Moonshot's OpenAI-compatible API." },
+      { question: "Kimi K3.1 Pro vs Kimi K3, which is cheaper?", answer: "Kimi K3.1 Pro is cheaper. It costs $2 input and $10 output per million tokens, against $3 and $15 for Kimi K3. For 1,000 support emails a month that is about $8 on Kimi K3.1 Pro versus $12 on Kimi K3. Both have a 1 million token context." },
+    ],
+    cta: { heading: "Want Kimi K3.1 Pro working inside your tools?", body: "We build AI agents and automations that let a business grow without adding headcount. On the call we tell you which model fits your work and what it costs at your volume.", service: "agent-development", link: services.agent },
+    related: [
+      { slug: "kimi-k3", line: "The previous Kimi flagship" },
+      { slug: "qwen-3-8-max", line: "Alibaba's flagship at a lower output price" },
+      { slug: "deepseek-v4-pro", line: "MIT-licensed flagship with off-peak rates" },
     ],
   },
   {

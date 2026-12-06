@@ -31,5 +31,5 @@ export const footer = {
       ],
     },
   ],
-  entity: "RZ Automate is a Rizon LLC company · 30 N Gould St Ste N, Sheridan, WY 82801",
+  entity: "RZ Automate (RZAutomate) is a Rizon LLC company · 30 N Gould St Ste N, Sheridan, WY 82801",
 };

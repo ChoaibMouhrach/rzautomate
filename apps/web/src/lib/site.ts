@@ -1,5 +1,6 @@
 export const site = {
   name: "RZ Automate",
+  alternateNames: ["RZAutomate", "rzautomate"] as readonly string[],
   description:
     "RZ Automate builds AI agents and n8n workflows that take lead follow-up, data entry, support replies and reporting off your team. Free 30-min call.",
   url: import.meta.env.PUBLIC_SITE_URL ?? "https://rzautomate.com",
@@ -14,7 +15,10 @@ export const company = {
   foundingDate: "2026-05",
   email: "choaib@rzautomate.com",
   logo: "/logo.png",
-  sameAs: ["https://www.linkedin.com/company/rzautomate"] as readonly string[],
+  sameAs: [
+    "https://www.linkedin.com/company/rzautomate",
+    "https://www.instagram.com/rz_automate",
+  ] as readonly string[],
   areaServed: "Worldwide",
   address: {
     streetAddress: "30 N Gould St Ste N",
@@ -50,4 +54,4 @@ export const legalNav = [
 ] as const;
 
 export const entitySentence =
-  "RZ Automate is an AI automation agency that builds AI agents and automated workflows so businesses can scale without hiring for every repetitive task.";
+  "RZ Automate (also written RZAutomate) is an AI automation agency that builds AI agents and automated workflows so businesses can scale without hiring for every repetitive task.";
